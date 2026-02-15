@@ -1,0 +1,7 @@
+{
+  "name": "Fashion Intelligence: Assortment Planner",
+  "description": "A sophisticated assortment planning platform for fashion category managers, featuring AI-driven trend forecasting, visual merchandising boards, and real-time financial performance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
